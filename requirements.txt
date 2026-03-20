@@ -3,3 +3,5 @@ scipy
 imageio
 matplotlib
 notebook
+opencv-python
+scikit-image

@@ -32,7 +32,3 @@ These are detailed in the `requirements.txt` file.
    ```
 2. Open the `image_dehazing.ipynb` notebook in your browser.
 3. Run the cells sequentially to see the dehazing process in action. The repository includes a sample image, `hazytest.png`, which is used to demonstrate the results.
-
-## Examples
-
-The provided `hazytest.png` serves as an example input to visualize the effectiveness of the traditional dehazing algorithms implemented in this project.
